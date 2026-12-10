@@ -58,3 +58,52 @@ article {
 article:hover {
     background-color: #d6eaff;
 }
+
+.torna-su {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    width: 60px;
+    
+    animation: saltella 1s ease-in-out infinite alternate;
+}
+
+@keyframes saltella {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(0, -10px);
+    }
+}
+
+@media (max-width: 768px) {
+
+    
+    header img {
+        width: 40px;
+    }
+
+    
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    
+    nav li {
+        font-size: 12px;
+        margin: 0 8px;
+    }
+
+    
+    .contenuto {
+        flex-direction: column;
+    }
+
+    
+    section,
+    aside {
+        width: 100%;
+    }
+}

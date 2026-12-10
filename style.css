@@ -1,0 +1,60 @@
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: "Orbitron", sans-serif;
+    color: #1a6bbf;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+nav li {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1a6bbf;
+    margin: 0 20px;
+    padding: 10px 0;
+    
+    border-bottom: 3px solid transparent;
+}
+
+nav a {
+    color: #1a6bbf;
+}
+
+nav li:hover {
+    border-bottom: 3px solid #1a6bbf;
+}
+
+.contenuto {
+    display: flex;
+    justify-content: space-between;
+}
+
+section {
+    width: 60%;
+    
+    background-image: url("https://picsum.photos/1200/600");
+}
+
+aside {
+    width: 30%;
+}
+
+aside img {
+    width: 300px;
+}
+
+article {
+    background-color: white;
+}
+
+article:hover {
+    background-color: #d6eaff;
+}
